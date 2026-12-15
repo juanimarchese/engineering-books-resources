@@ -6,6 +6,7 @@ Companion code patterns, checklists, and engineering templates for the **AI Engi
 
 | Book | Amazon | Resources |
 |---|---|---|
+| **System Design Interview for AI-Era Engineers** | [Kindle / Paperback](https://www.amazon.com/dp/B0HW2K1LLJ) | [`ai/system-design-interview-ai/`](ai/system-design-interview-ai/) |
 | **Shipping AI Features** | [Kindle / Paperback](https://www.amazon.com/dp/B0HV4M5L8X) | [`ai/shipping-ai-features/`](ai/shipping-ai-features/) |
 | **Running LLM Apps in Production** | [Kindle / Paperback](https://www.amazon.com/dp/B0HRX6R9QH) |  |
 | **Securing AI Agents** | [Kindle / Paperback](https://www.amazon.com/dp/B0HRVK24JT) |  |
@@ -22,6 +23,7 @@ Companion code patterns, checklists, and engineering templates for the **AI Engi
 | Book | Amazon | Resources |
 |---|---|---|
 | **Blameless** | [Kindle / Paperback](https://www.amazon.com/dp/B0HTKBR77L) | [`em/blameless-incident-management/`](em/blameless-incident-management/) |
+| **The Sustainable Engineer** | [Kindle / Paperback](https://www.amazon.com/dp/B0HV1PKNBW) | [`em/the-sustainable-engineer/`](em/the-sustainable-engineer/) |
 | **Technical Debt for Engineering Leaders** | [Kindle / Paperback](https://www.amazon.com/dp/B0HTKBG7DR) | |
 | **Product Management Skills for Engineering Managers** | [Kindle / Paperback](https://www.amazon.com/dp/B0H8PTH3RM) |
 | **From Senior to Staff Engineer** | [Kindle / Paperback](https://www.amazon.com/dp/B0HSP9G4SF) |
