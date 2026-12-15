@@ -8,8 +8,8 @@ Companion code patterns, checklists, and engineering templates for the **AI Engi
 |---|---|---|
 | **System Design Interview for AI-Era Engineers** | [Kindle / Paperback](https://www.amazon.com/dp/B0HW2K1LLJ) | [`ai/system-design-interview-ai/`](ai/system-design-interview-ai/) |
 | **Shipping AI Features** | [Kindle / Paperback](https://www.amazon.com/dp/B0HV4M5L8X) | [`ai/shipping-ai-features/`](ai/shipping-ai-features/) |
-| **Running LLM Apps in Production** | [Kindle / Paperback](https://www.amazon.com/dp/B0HRX6R9QH) |  |
-| **Securing AI Agents** | [Kindle / Paperback](https://www.amazon.com/dp/B0HRVK24JT) |  |
+| **Running LLM Apps in Production** | [Kindle / Paperback](https://www.amazon.com/dp/B0HRX6R9QH) | [`ai/running-llm-apps-production/`](ai/running-llm-apps-production/) |
+| **Securing AI Agents** | [Kindle / Paperback](https://www.amazon.com/dp/B0HRVK24JT) | [`ai/securing-ai-agents/`](ai/securing-ai-agents/) |
 | **Building MCP Servers** | [Kindle / Paperback](https://www.amazon.com/dp/B0HR35BN8W) | [`ai/building-mcp-servers/`](ai/building-mcp-servers/) |
 | **RAG That Actually Works** | [Kindle / Paperback](https://www.amazon.com/dp/B0HR13XGY3) | [`ai/rag-that-actually-works/`](ai/rag-that-actually-works/) |
 | **Coding Agents in Practice** | [Kindle / Paperback](https://www.amazon.com/dp/B0HNN58R4B) |  |
