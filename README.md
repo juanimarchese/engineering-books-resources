@@ -27,7 +27,7 @@ Companion code patterns, checklists, and engineering templates for the **AI Engi
 | **Technical Debt for Engineering Leaders** | [Kindle / Paperback](https://www.amazon.com/dp/B0HTKBG7DR) | |
 | **Product Management Skills for Engineering Managers** | [Kindle / Paperback](https://www.amazon.com/dp/B0H8PTH3RM) |
 | **From Senior to Staff Engineer** | [Kindle / Paperback](https://www.amazon.com/dp/B0HSP9G4SF) |
-| **The Tech Lead Handbook** | [Kindle / Paperback](https://www.amazon.com/dp/B0HSP4GBMZ) |
+| **The Tech Lead Handbook** | [Kindle / Paperback](https://www.amazon.com/dp/B0HSP4GBMZ) | [`em/tech-lead-handbook/`](em/tech-lead-handbook/) |
 | **Hiring Engineers in the AI Era** | [Kindle / Paperback](https://www.amazon.com/dp/B0HQ5DWMX7) | [`em/hiring-engineers-ai-era/`](em/hiring-engineers-ai-era/) |
 | **The AI-Augmented Engineering Team** | [Kindle / Paperback](https://www.amazon.com/dp/B0HQ4GVNSK) | [`em/ai-augmented-engineering-team/`](em/ai-augmented-engineering-team/) |
 | **The Engineering Manager's People Playbook** | [Kindle / Paperback](https://www.amazon.com/dp/B0HPCMRZQV) |
