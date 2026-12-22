@@ -39,6 +39,7 @@ Companion code patterns, checklists, and engineering templates for the **AI Engi
 | Book | Amazon | Resources |
 |---|---|---|
 | **TDD en la era de la IA** | [Kindle / Paperback](https://www.amazon.com/dp/B0HTK828Y8) | [`ai/tdd-en-la-era-de-la-ia/`](ai/tdd-en-la-era-de-la-ia/) |
+| **Tus primeros 90 días como Engineering Manager** | [Kindle / Paperback](https://www.amazon.com/dp/B0HX6F6W13) | [`em/tus-primeros-90-dias-em/`](em/tus-primeros-90-dias-em/) |
 
 ## License
 
