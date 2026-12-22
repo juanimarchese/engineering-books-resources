@@ -34,6 +34,12 @@ Companion code patterns, checklists, and engineering templates for the **AI Engi
 | **Your First 90 Days as an Engineering Manager** | [Kindle / Paperback](https://www.amazon.com/dp/B0HPBL6NZ4) |
 | **From Manager to Director** | [Kindle / Paperback](https://www.amazon.com/dp/B0H8LP96YB) |
 
+## Ediciones en Español
+
+| Book | Amazon | Resources |
+|---|---|---|
+| **TDD en la era de la IA** | [Kindle / Paperback](https://www.amazon.com/dp/B0HTK828Y8) | [`ai/tdd-en-la-era-de-la-ia/`](ai/tdd-en-la-era-de-la-ia/) |
+
 ## License
 
 MIT License — free to adapt for your team and production systems.
